@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# QGIS temporary/backup
+*.qgs~
+*.qgz~
+
+# Large geospatial data
+*.tif
+*.tiff
+*.jp2
+*.img
+*.hdf
+*.h5
+
+# Vector data
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Sentinel-2
+*.SAFE/
+
+# Temporary
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
